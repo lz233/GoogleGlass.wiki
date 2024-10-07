@@ -6,7 +6,7 @@ Turn off Glass. Hold the camera button, then press the power button once. Contin
 
 After entering Recovery Mode, press camera button once to navigate to next option, hold it to select the item.
 
-## via Adb
+## Via Adb
 
 ```
 adb reboot bootloader
